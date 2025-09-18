@@ -1,2 +1,21 @@
-# html3
-html program3
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h4> drop down button</h4>
+    <label for ="cars">choose a car:</label>
+    <select id="cars" name="cars">
+        <option value=" "></option>
+        <option value="Bmw ">BMW</option>
+        <option value=" volvo">VOLVO</option>
+        <option value="tata">TATA</option>
+        <option value="suzuki ">suzuki</option>
+    </select>
+
+
+</body>
+</html>
